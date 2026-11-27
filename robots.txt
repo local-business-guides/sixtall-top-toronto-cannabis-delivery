@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/sixtall-top-toronto-cannabis-delivery/sitemap.xml
